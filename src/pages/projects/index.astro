@@ -43,6 +43,31 @@ import Layout from '../../layouts/Layout.astro';
       <li class="project-card">
         <span class="tag">Machine Learning</span>
         <h3>
+          <a href="/notebooks/satellite-land-cover-classification.html">
+            Satellite Land-Cover Classification
+          </a>
+        </h3>
+        <p>
+          Two kinds of neural network in PyTorch, one built from convolutional
+          filters and one that reads a picture a row at a time, compared on
+          4,000 EuroSAT satellite tiles of five kinds of vegetation. Each is
+          trained at two sizes and from three random starts, and the choice
+          between them is made on validation data only.
+        </p>
+        <p>
+          The filter network scored 82.2% on held-out test tiles against 51.3%
+          for logistic regression and 20.0% for always guessing the most common
+          kind. Its weak spot is herbaceous vegetation mistaken for permanent
+          crop, and every explanation I offer carries a confidence level and a
+          competing reading.
+        </p>
+        <p>
+          <a href="/notebooks/satellite-land-cover-classification.html">Read the notebook &rarr;</a>
+        </p>
+      </li>
+      <li class="project-card">
+        <span class="tag">Machine Learning</span>
+        <h3>
           <a
             href="https://github.com/jacob-torres/grid-battery-rl-agent"
             rel="external noopener"
