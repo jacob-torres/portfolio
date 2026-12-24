@@ -33,13 +33,35 @@ import Layout from '../../layouts/Layout.astro';
 
     <p>
       Python machine learning and statistical analysis on real-world data:
-      classification, clustering, reinforcement learning, and recommendation
-      models, a Flask app that prices Airbnb rentals, and a hypothesis-tested
+      speech and image classification, clustering, reinforcement learning, and
+      recommendation models, a Flask app that prices Airbnb rentals, and a hypothesis-tested
       analysis of federal housing data. Each project links to its notebook or
       write-up.
     </p>
 
     <ul class="project-list" aria-label="Data science projects">
+      <li class="project-card">
+        <span class="tag">Machine Learning</span>
+        <h3>
+          <a href="/notebooks/dialect-classification.html">
+            Guessing a Speaker's Dialect Region
+          </a>
+        </h3>
+        <p>
+          Vowel formants and logistic regression against a pretrained speech
+          model, wav2vec 2.0, probed layer by layer and then fine-tuned, to tell
+          which of eight American English dialect regions a speaker comes from
+          in the TIMIT corpus. No speaker appears in both training and testing.
+        </p>
+        <p>
+          The fine-tuned model scored 33.3% balanced accuracy against 25.3% for
+          the formant baseline and 12.5% for guessing, but the 95% intervals
+          overlap, so the test set cannot show that it is better.
+        </p>
+        <p>
+          <a href="/notebooks/dialect-classification.html">Read the notebook &rarr;</a>
+        </p>
+      </li>
       <li class="project-card">
         <span class="tag">Machine Learning</span>
         <h3>
